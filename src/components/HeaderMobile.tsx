@@ -26,7 +26,7 @@ export function HeaderMobile() {
 
   return (
     <>
-      <button
+      {/* <button
         onClick={() => setOpen(!open)}
         className={cn(
           "fixed right-2 top-2.5 z-50 rounded-full p-2 transition-colors duration-200 hover:bg-muted focus:outline-none active:bg-muted md:hidden",
@@ -38,7 +38,7 @@ export function HeaderMobile() {
         ) : (
           <Menu className="size-5 text-muted-foreground" />
         )}
-      </button>
+      </button> */}
 
       <nav
         className={cn(
@@ -93,7 +93,7 @@ export function HeaderMobile() {
             <Icons.gitHub className="size-6" />
             <span className="sr-only">GitHub</span>
           </Link>
-          <ModeToggle />
+          {/* <ModeToggle /> */}
         </div>
       </nav>
     </>

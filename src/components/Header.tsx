@@ -6,6 +6,10 @@ import { Icons } from "./Icon";
 import { cn } from "@/utils/cn";
 import Link from "next/link";
 import { Button } from "./Button";
+import Image from "next/image";
+import logoImage from '@/assets/images/logo.png'
+
+
 
 interface NavBarProps {
   scroll?: boolean;
@@ -14,7 +18,7 @@ interface NavBarProps {
 
 const items = [
   { href: "#features", disabled: false, title: "ویژگی " },
-  { href: "#demo", disabled: false, title: "دمو" },
+  // { href: "#demo", disabled: false, title: "دمو" },
   { href: "#faq", disabled: false, title: "سوالات متداول" },
 ]
 
@@ -45,17 +49,23 @@ export function Header({ scroll = false }: NavBarProps) {
 
   return (
     <header
-      className={`sticky top-0 z-40 flex w-full justify-center bg-background/60 backdrop-blur-xl transition-all ${
+      className={`sticky top-0 z-40 flex w-full justify-center  backdrop-blur-xl transition-all ${
         scroll ? (scrolled ? "border-b" : "bg-transparent") : "border-b"
       }`}
     >
       <MaxWidthWrapper
-        className="flex h-14 items-center justify-between py-4"
+        className="flex h-14 items-center justify-between py-4 "
         large={documentation}
       >
         <div className="flex gap-6 md:gap-10">
-          <div className="flex items-center space-x-1.5">
-            <Icons.logo />
+          <div className="flex items-center space-x-1.5 ">
+            {/* <Icons.logo /> */}
+            <Image
+              src={logoImage}
+              alt={"logo"}
+              width={60}
+              height={60}
+            />
             <span className="font-urban text-xl font-bold">
               {"Nora Tech"}
             </span>
@@ -85,9 +95,13 @@ export function Header({ scroll = false }: NavBarProps) {
             variant="default"
             size="sm"
             rounded="full"
+            onClick={(e)=>{
+              const sectionId = 'contact'.replace('#', '');
+              scrollToSection(sectionId);
+            }}
           >
-            <span>Sign In</span>
             <Icons.arrowRight className="size-4" />
+            <span className="font-vazirmatn">تماس با ما</span>
           </Button>
         </div>
       </MaxWidthWrapper>

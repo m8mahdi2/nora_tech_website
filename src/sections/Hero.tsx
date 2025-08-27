@@ -6,7 +6,7 @@ import "../app/globals.css";
 import MaxWidthWrapper from "@/components/MaxWidthWrapper";
 import Image from "next/image";
 // import posterImage from '@/assets/images/blog-post-2.jpg'
-import posterImage from '@/assets/images/img.png'
+import posterImage from '@/assets/images/img_main.png'
 
 
 
@@ -17,18 +17,16 @@ export default async function Hero() {
       <section className="space-y-6 py-12 sm:py-20 lg:py-20">
         <div className="container flex max-w-5xl flex-col items-center gap-5 text-center">
          
-          <Link
-            href="https://twitter.com/miickasmt/status/1810465801649938857"
+          <div
             className={cn(
               buttonVariants({ variant: "outline", size: "sm", rounded: "full" }),
               "px-4",
             )}
-            target="_blank"
           >
             <span className="mr-3">🎉</span>
-            <span className="hidden md:flex">Introducing&nbsp;</span> Next Auth
-            Roles Template on <Icons.twitter className="ml-2 size-3.5" />
-          </Link>
+             
+            <span className="hidden md:flex font-vazirmatn">آینده خرید هوشمند را همین امروز تجربه کنید!</span> 
+          </div>
 
           <h1 className="text-balance font font-vazirmatn text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-[66px]">
           {/* <h1 className="text-balance font font-urban text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl lg:text-[66px]"> */}
@@ -46,7 +44,7 @@ export default async function Hero() {
             پرداختی سریع، بدون تماس و بدون نیاز به اپراتور نورا آینده‌ی فروشگاه شما را همین امروز رقم می‌زند
           </p>
 
-          <div
+          {/* <div
             className="flex justify-center space-x-2 md:space-x-4"
             style={{ animationDelay: "0.4s", animationFillMode: "forwards" }}
           >
@@ -79,7 +77,7 @@ export default async function Hero() {
                 <span className="hidden sm:inline-block">Star on</span> GitHub{" "}
               </p>
             </Link>
-          </div>
+          </div> */}
 
         </div>
       </section>
